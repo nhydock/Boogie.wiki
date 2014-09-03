@@ -41,8 +41,8 @@ You can define commands like so (Java apps are a pretty easy example, but others
 {
     "game" : {
         "execute" : {
-	    "win" : "java -cp storymode.jar;storymode_assets.jar core.common.SMRunner",
-	    "mac" : "java -cp storymode.jar:storymode_assets.jar core.common.SMRunner",
+            "win" : "java -cp storymode.jar;storymode_assets.jar core.common.SMRunner",
+            "mac" : "java -cp storymode.jar:storymode_assets.jar core.common.SMRunner",
             "nix" : "java -cp storymode.jar:storymode_assets.jar core.common.SMRunner"
         }
     },
