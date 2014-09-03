@@ -9,7 +9,7 @@ Boogie is that something more.  It also integrates and formats README files foun
 
 The entire application is made using [LibGDX 1.3.1](https://github.com/libgdx/libgdx), so it sits best with LibGDX applications.  If hardware requirements prevent the launcher from running, then your game probably wouldn't launch either.  This eliminates some degree of frustration that I was personally getting from users when distributing GetDown with a modern libgdx game.  Users were able to download and update files, but the game itself couldn't launch.  This was thanks to different requirements for each step of the process.  Using Boogie with a LibGDX game eliminates that issue.
 
-As for Boogie's UI is pretty hard coded, but the core logic is abstracted out in case you want to restyle around it.  Its completely coding using [Scene 2D](https://github.com/libgdx/libgdx/wiki/Scene2d) and the [Gdx-ai extension](https://github.com/libgdx/libgdx/wiki/State-Machine), so it's nothing too complex to work with.
+As for Boogie's UI is pretty hard coded, but most of the core logic is abstracted out in case you want to restyle around it.  Its done entirely using [Scene 2D](https://github.com/libgdx/libgdx/wiki/Scene2d) and the [Gdx-ai extension](https://github.com/libgdx/libgdx/wiki/State-Machine), so it's nothing too complex to work with.
 
 ## GetDown and Boogie
 As stated before, I was using GetDown and needed something a bit more full-featured for my game.  So let's go over just a list of what each does.
