@@ -68,7 +68,7 @@ There are currently 4 supported data types, with their own options and acceptabl
 
 | Type | UI Element | Options | Default | Example |
 | --- | --- | --- | --- | --- |
-| Select | Dropdown   | array   |int index  | ``` { "type":"select", "options": ['800x600', '640x480', '1920x1080'], "default":2 } ``` |
-| Boolean | Switch    | none    |true/false| ``` { "type":"boolean", "default" : true } ``` |
-| Float | Slider      | [min,max,step] | float | ``` { "type":"float", "options" : [0.0, 1.0, .5], "default" : 5.0 } ``` |
-| Select | Large Label | none | none | ``` { "title":"My Section", "type":"divider" } ``` |
+| Select | Dropdown   | array   |int index  | [Link](https://github.com/nhydock/Boogie/blob/master/boogie.cfg#L19) |
+| Boolean | Switch    | none    |true/false| [Link](https://github.com/nhydock/Boogie/blob/master/boogie.cfg#L27) |
+| Float | Slider      | [min,max,step] | float | [Link](https://github.com/nhydock/Boogie/blob/master/boogie.cfg#L36) |
+| Divider | Large Label | none | none | [Link](https://github.com/nhydock/Boogie/blob/master/boogie.cfg#L15) |
