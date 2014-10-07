@@ -22,16 +22,15 @@ Boogie doesn't allow for much appearance customization without overriding files,
 }
 ```
 
-### Setting Repository
-Defining your repository doesn't take much.  Only two values are required: The repository url and the branch to checkout
+### Setting Build Repository
+Defining your repository doesn't take much.  Only one value is required: The root directory url.  If using github, you can use the *raw* portion of the site to distribute your files from directly if you don't feel like using github pages.
 ```json
 {
-    "repo" : {
-        "url" : "https://github.com/nhydock/Storymode.git",
-        "branch" : "builds"
-    },
+    "url" : "https://raw.githubusercontent.com/nhydock/Storymode/builds/",
 }
 ```
+
+For the url to work, you must have a __boogie.hash__ file in the root directory at that url
 
 ### Defining executable commands
 Depending on what Operating Systems your application supports, you can define what commands to run from Boogie.  Boogie currently supports launching commands from Windows, Mac OS X, and Linux/*nix operating systems
