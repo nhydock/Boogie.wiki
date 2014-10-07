@@ -1,6 +1,6 @@
 _A quick introduction to what Boogie is_
 
-Boogie is exactly what it doesn't sound like it should do.  It's not a rhtyhm game, it's not a dancing robot, it's just an application launcher that can be distributed primarily with video games in mind where their builds are stored in git repository branches.
+Boogie is exactly what it doesn't sound like it should do.  It's not a rhtyhm game, it's not a dancing robot, it's just an application launcher and updater that can be distributed primarily with video games in mind.
 
 ## Why Boogie?
 I made this primarily as a suitable replacement for [GetDown](https://github.com/threerings/getdown) for my own video games.  Distributing on mulitple different platforms ranging from [Github](http://github.com/), to [Desura](http://desura.com/), to [itch.io](http://itch.io), I wanted a single place that would send out patches and updates to my binary files without having to do much work.  GetDown by itself was perfect for that, however I needed something more than just a distribution tool.  
@@ -28,8 +28,7 @@ As stated before, I was using GetDown and needed something a bit more full-featu
 * do anything aside from updating and launching
 
 ### Boogie does
-* Git-based versioning of files
-* Download, Replace, Delete, and general management of data thank to Git
+* Direct downloading based on MD5 hash versioning of files, just like GetDown
 * Custom, easily defined settings panel that appends cmd line args to execution statements
 * Built-in Readme viewer for games that have a README file
 * allow execution of statements based on OS
@@ -37,8 +36,6 @@ As stated before, I was using GetDown and needed something a bit more full-featu
 
 ### Boogie does not
 * work on machines that do not support at least OpenGL ES 2 (libgdx requirements)
-* downloads files from anything other than Git repositories
-* allow for non-versioned distribution of files
 * work on anything aside from the desktop due to using LWJGL, so no web launching
 
 So after looking at that list, you can probably decide which you'd rather use for your project.
